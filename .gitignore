@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Database
+market_gap.db
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS metadata
+.DS_Store
+Thumbs.db
